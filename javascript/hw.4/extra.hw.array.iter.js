@@ -1,3 +1,6 @@
+
+////// це йшло після hw3;
+
 ///#WpkK0ZH1
 let arr = [1,2,3,4,5,'q','q','q','q','q',true,false];
 
@@ -168,7 +171,7 @@ if (item.genre.length  > maxGenre){
     for (let item of bookStore) {
 
         if(item.cout == max){
-            console.log(`the biggest books is ${item.name}`)
+            console.log(`the biggest book is ${item.name}`)
         }
 
         if (bookLng == item.name.length){
