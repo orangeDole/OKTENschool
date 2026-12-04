@@ -1,16 +1,23 @@
- let x = [{currency:'USD',value:25},{currency:'EUR',value:42}];
+ let array = [{currency:'USD',value:25},{currency:'EUR',value:42}];
  
  function exchange (sumUAH,currencyValues,exchangeCurrency){
 
-    
-return   exchangeCurrency === 'USD' ? (sumUAH / currencyValues[0].value) : false
-              ||
-         exchangeCurrency == 'EUR'  ? (Math.floor(sumUAH / currencyValues[1].value)) : false;
+    if (exchangeCurrency === "USD" || exchangeCurrency === "EUR"){
 
+for (let item of currencyValues) {
 
+    if (item.currency === exchangeCurrency) {
+let res = Math.floor(sumUAH / item.value);
+console.log(`your exchange for ${sumUAH}:UAH TO currency:${exchangeCurrency} :${res}${exchangeCurrency}`)
+    }
+}  
+   
+}  else{
+
+    console.log("wrong type")
+}
  }
 
- let result = exchange(10000,x,'USD')
+ exchange(1000,array,"EUR")
 
 
- console.log(result)
