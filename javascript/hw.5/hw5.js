@@ -18,6 +18,6 @@ if (item_to_exchange.length < 1 ) {
 return    item_to_exchange; 
 }
 
-let result = exchange(1000,currencyArray,'USD')
+let result = exchange(1000,currencyArray,'PLN')
 
 console.log(result)
