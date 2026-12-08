@@ -1,39 +1,22 @@
-let currencyArray = [{currency:'USD',value:40},{currency:'EUR',value:42}];
+let currencyArray = [{currency:'USD',value:40},{currency:'EUR',value:42},{currency:'PLN',value:23}];
 
 
 
+const exchange = (sumUah,curencyVal,exchangeCurrency)=>{
+    const item_to_exchange = [];
 
-const exchange = (sumUah,curencyVal,exchangeCurrency) =>{
-
-const counter = ()=>{
     for (let item of curencyVal){
-
-if (item.currency ===  exchangeCurrency){
-    let result = Math.floor(sumUah / item.value);
-    console.log(`Your exchange for UAH:${sumUah} => ${exchangeCurrency}:${result}`)
-}
+        if (item.currency === exchangeCurrency) {
+            item.exchange = Math.floor(sumUah / item.value);
+            item_to_exchange.push(item)
+        }
     }
+
+if (item_to_exchange.length < 1 ) {
+    return "Try again later";
+}
+return    item_to_exchange; 
 }
 
-switch(exchangeCurrency){
+console.log(exchange(10000,currencyArray,'EUR'))
 
-    case "USD":
-        counter();
-        break;
-
-     case "EUR":
-
-        counter();
-        break;   
-
-        default:
-            console.log("wrong type");
-}
-
-
-
-}
-
-
-
-exchange(10000,currencyArray,"EUR")
