@@ -18,5 +18,6 @@ if (item_to_exchange.length < 1 ) {
 return    item_to_exchange; 
 }
 
-console.log(exchange(10000,currencyArray,'EUR'))
+let result = exchange(1000,currencyArray,'USD')
 
+console.log(result)
