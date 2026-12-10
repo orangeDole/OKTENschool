@@ -30,5 +30,26 @@ console.log(callback(this[i]))
     }
 }
 
+//ADDED  INDEX ,ARRAY TO CALLBACK;
+// x.myForEach((el)=> el)
 
-x.myForEach((el)=> el)
+
+// Array.prototype.myFilter = function(callback) {
+// let arr =[];
+
+//     for (let i = 0 ; i < this.length;i++) {
+// let item = this[i];
+// let result = callback(item,i,this);
+
+// arr.push(result)
+
+// }
+
+//     return arr;
+
+// }
+// let arr =[ 2,4,6,8,10,12,14];
+// console.log(arr.myFilter((el,indx,array)=> `element ${el}: index:${indx}  array:${array}`)
+// )
+// // el[0] = 2; el[1] = 4
+ 
