@@ -54,10 +54,9 @@ return  Object.assign({},...user);
  
  res.sayhello(res.name)
 
- 
 
- console.log(`my object`,res);
- console.log(`other` ,company);
+
+
 
  
 
