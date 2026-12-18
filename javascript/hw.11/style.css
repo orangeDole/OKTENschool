@@ -1,0 +1,55 @@
+html,body{
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    background-image: url("png/couleur-tomatoes-10368988_1920.jpg");
+}
+#cont{
+    
+    overflow-y: scroll;
+    width: 80%;
+    height: 100%;
+    border: 1px solid gold;
+
+        display: flex;
+        justify-content: center;        
+        flex-wrap: wrap;
+        box-sizing: border-box;
+
+        background-color: rgba(243, 255, 255, 0.247);
+
+}
+
+.card{   
+     background-color: rgb(210, 204, 200);
+
+
+    margin:2px;
+    width: 20%;
+    height: 50%;
+
+
+    box-sizing: border-box;
+    border: 1px solid black;
+    padding: 5px;
+
+    display: flex;
+    flex-direction: column;
+}
+.png{
+    width: 30%;
+    height: 25%;
+    background-size: contain;
+    border-radius: 10%;
+}
+span{
+    font-size: 15px;
+    font-weight: 700;
+}
