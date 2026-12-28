@@ -37,10 +37,18 @@ let   userValue = inpValue.split('').slice(equal +1).join('');///
 
 if(name.length <= 1 || userValue < 1  || userValue > 1000) {////*0
     console.log('check your credentials')
+
+       card_not_valid.style.display = 'block';
+   card_not_valid.textContent ='Name should contain  more than 1 Char.  Example: petia=23'
+   setTimeout(()=>{
+
+    card_not_valid.style.display='none'
+   },2500)
+
 } else{
     ////test for name ;
-    const nameRegEx = /^[^0+/+\s+/\\\]\[123456789!@#$%^&*`;'.|()_\/=+]*$/.test(name);
-    const ageRegEx  = /^[^\s+A-Z/\\[\\!\]\/@#$%^&*()_\/=+]*$/i.test(userValue);
+    const nameRegEx = /^[^0+/+\s+/\\\]\[123456789!@#$%^&*`;'.,|()_\/=+]*$/.test(name);
+    const ageRegEx  = /^[^\s+A-Z/\\[\\!\]\/@#$%^&*()_\/=+.,'";]*$/i.test(userValue);
 
 
 
