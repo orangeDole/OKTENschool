@@ -47,8 +47,8 @@ if(name.length <= 1 || userValue < 1  || userValue > 1000) {////*0
 
 } else{
     ////test for name ;
-    const nameRegEx = /^[^0+/+\s+/\\\]\[123456789!@#$%^&*`;'.,\|+\/()_\/=+]*$/.test(name);
-    const ageRegEx  = /^[^\s+A-Z/\\[\\!\]\/@#$%^&*()_\/=+.,'";\|+\/]*$/i.test(userValue);
+    const nameRegEx = /^[^0+/+\s+/\\\]\[123456789!@#$%^&*`;'.,\|+\/()_\/=+\{/\}]*$/.test(name);
+    const ageRegEx  = /^[^\s+A-Z/\\[\\!\]\/@#$%^&*()_\/=+.,'";\|+\/\+{/\}/]*$/i.test(userValue);
 
 
 
